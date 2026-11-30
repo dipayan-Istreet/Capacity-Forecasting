@@ -1,0 +1,17 @@
+numpy
+pandas
+fastparquet
+opensearch-py
+pyarrow 
+tqdm
+numpy
+matplotlib
+seaborn
+scikit-learn
+hdbscan
+ipython
+streamlit
+plotly
+xgboost
+pyarrow
+umap-learn

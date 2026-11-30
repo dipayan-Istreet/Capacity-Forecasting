@@ -1,0 +1,25 @@
+# Excluded project folders
+Data/
+ib_kpi/
+ib_txn/
+linux_venv/
+
+# Python virtual environments
+venv*/
+.venv/
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
